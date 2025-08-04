@@ -1,9 +1,9 @@
 import { GoogleGenAI } from "@google/genai";
 import readlineSync from "readline-sync";
-
+import {GOOGLE_GENAI_APIKEY} from './config/index.js'
 //creating instance of GoogleGenAI
 const ai = new GoogleGenAI({
-  apiKey: "AIzaSyBL7xm4j0-wEUNQT1os7Tudd8jFctWcneg",
+  apiKey: GOOGLE_GENAI_APIKEY,
 });
 
 const chat = ai.chats.create({
